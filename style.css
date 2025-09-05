@@ -1,0 +1,593 @@
+/* style.css (เวอร์ชันสมบูรณ์ - Colorful & Cute Theme) */
+
+/* --- 1. :root Variables (ชุดสีหลัก) --- */
+:root {
+    --cute-pink: #FF87AB;
+    --cute-peach: #FFACAC;
+    --cute-yellow: #FFD36E;
+    --cute-mint: #A3E4D7;
+    --cute-sky: #A9DEF9;
+    --text-dark: #5C5470;
+    --text-light: #888392;
+    --bg-main: #FDF6F0; /* สีพื้นหลังโทนอุ่นเหมือนกระดาษ */
+    --white: #FFFFFF;
+    --border-color: #E4D8C9;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* --- 2. General & Typography --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* --- 3. Login & Register Page Styles --- */
+.login-register-body {
+    background: linear-gradient(135deg, var(--cute-sky) 0%, var(--cute-peach) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.form-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+.form-box {
+    background: var(--white);
+    padding: 2.5rem 3rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 2px solid white;
+}
+.form-title {
+    color: var(--cute-pink);
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.input-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+.input-group i {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--cute-peach);
+}
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border: 2px solid var(--border-color);
+    border-radius: 50px;
+    font-family: 'Kanit', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+.input-group input:focus, .input-group select:focus {
+    outline: none;
+    border-color: var(--cute-pink);
+    box-shadow: 0 0 10px rgba(255, 135, 171, 0.3);
+}
+.form-button {
+    width: 100%;
+    padding: 14px;
+    background: var(--cute-pink);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+.form-button:hover {
+    background-color: #F86A9B;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 135, 171, 0.4);
+}
+.form-link {
+    margin-top: 2rem;
+    font-size: 0.95rem;
+}
+.form-link a {
+    color: var(--cute-pink);
+    font-weight: 700;
+    text-decoration: none;
+}
+.error {
+    background-color: #FFEDED;
+    color: #D9534F;
+    padding: 10px;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #FFC9C9;
+}
+
+/* --- 4. Main Layout (Navbar, Footer, Hero) --- */
+.navbar, .footer {
+    background-color: var(--white);
+    padding: 1rem 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.footer {
+    position: static;
+    margin-top: 3rem;
+    padding: 2rem;
+    border-top: 2px solid var(--border-color);
+    color: var(--text-light);
+    text-align: center;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.nav-logo {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--cute-pink);
+    text-decoration: none;
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.nav-menu a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-menu a:hover { color: var(--cute-pink); }
+.nav-button {
+    background-color: var(--cute-pink);
+    color: var(--white) !important;
+    padding: 0.7rem 1.5rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    border: none;
+}
+.nav-button:hover {
+    background-color: #F86A9B;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 135, 171, 0.4);
+}
+.hero {
+    background: linear-gradient(135deg, var(--cute-sky) 0%, var(--cute-peach) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    color: var(--white);
+    border-bottom: 5px solid var(--white);
+}
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+}
+.hero-content p {
+    font-size: 1.25rem;
+    margin-top: 0.5rem;
+    background-color: rgba(255,255,255,0.2);
+    display: inline-block;
+    padding: 0.2rem 1rem;
+    border-radius: 50px;
+}
+
+/* --- 5. Dashboard Page Styles --- */
+.main-container {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+}
+.content-section {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 20px;
+    margin-bottom: 2.5rem;
+    box-shadow: var(--shadow);
+    border: 2px solid var(--border-color);
+}
+.content-section h2, .dashboard-panel h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.content-section h2 i, .dashboard-panel h3 i {
+    color: var(--cute-pink);
+}
+.section-flex {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.image-content img {
+    width: 100%;
+    border-radius: 16px;
+}
+.cards-container-horizontal {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.course-card-h {
+    border: 2px dashed var(--border-color);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+.course-card-h:hover {
+    border-color: var(--cute-yellow);
+    box-shadow: var(--shadow);
+}
+.card-icon {
+    font-size: 2.8rem;
+    min-width: 50px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+.course-card-h:hover .card-icon {
+    transform: rotate(-10deg) scale(1.1);
+}
+.course-card-h:nth-child(1) .card-icon { color: var(--cute-mint); }
+.course-card-h:nth-child(2) .card-icon { color: var(--cute-sky); }
+.course-card-h:nth-child(3) .card-icon { color: var(--cute-peach); }
+.course-card-h .card-text-content h4 {
+    font-size: 1.3rem;
+    color: var(--text-dark);
+    margin: 0 0 0.25rem 0;
+}
+.course-card-h .card-text-content p {
+    font-size: 1rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- 6. Lesson Page Styles --- */
+.lesson-stepper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.lesson-stepper::before {
+    content: '';
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    bottom: 35px;
+    width: 4px;
+    background-color: transparent;
+    border-left: 4px dashed var(--border-color);
+    z-index: 0;
+}
+.step {
+    background-color: var(--white);
+    border: 2px solid var(--border-color);
+    border-radius: 24px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+.step.locked {
+    background-color: #f9f5ea;
+    opacity: 0.7;
+}
+.step.active:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+.step-icon {
+    font-size: 2.2rem;
+    color: white;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 3px solid white;
+}
+.step:nth-of-type(1) .step-icon, .step:nth-of-type(5) .step-icon { background-color: var(--cute-sky); }
+.step:nth-of-type(2) .step-icon, .step:nth-of-type(3) .step-icon, .step:nth-of-type(4) .step-icon { background-color: var(--cute-mint); }
+.step:nth-of-type(6) .step-icon, .step:nth-of-type(7) .step-icon, .step:nth-of-type(8) .step-icon { background-color: var(--cute-yellow); color: var(--text-dark); }
+.step:nth-of-type(9) .step-icon { background-color: var(--cute-pink); }
+.step:nth-of-type(10) .step-icon { background-color: var(--cute-purple); }
+.step.locked .step-icon {
+    background-color: #d3cbb8;
+}
+.step-content h4 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0 0 0.25rem 0;
+    color: var(--text-dark);
+}
+.step-content p {
+    margin: 0;
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+.lesson-button {
+    display: inline-block;
+    background-color: var(--cute-sky);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.lesson-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+.certificate-button { background-color: var(--cute-pink); }
+.score-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-top: 1rem;
+    color: white;
+}
+.score-badge.complete {
+    background-color: var(--cute-mint);
+    color: var(--text-dark);
+}
+.score-badge.fail {
+    background-color: var(--cute-peach);
+}
+
+/* --- 7. Quiz Page Styles --- */
+.quiz-container { max-width: 800px; }
+.quiz-form {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border: 2px solid var(--border-color);
+}
+.quiz-form h1 {
+    text-align: center;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+}
+.question-block {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px dashed var(--border-color);
+}
+.question-block h4 { font-size: 1.3rem; margin-bottom: 1rem; }
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.options label {
+    background-color: var(--bg-main);
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+.options label:hover {
+    border-color: var(--cute-yellow);
+}
+.options input[type="radio"] { margin-right: 10px; }
+.submit-quiz { width: 100%; padding: 1rem; font-size: 1.1rem; }
+
+/* --- 8. Chapter View Styles --- */
+.back-to-lessons {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+}
+.back-to-lessons:hover { color: var(--cute-pink); }
+.chapter-title {
+    color: var(--text-dark);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.chapter-divider {
+    border: 0;
+    height: 2px;
+    background-image: linear-gradient(to right, rgba(255, 135, 171, 0), rgba(255, 135, 171, 1), rgba(255, 135, 171, 0));
+    margin-bottom: 2rem;
+}
+.chapter-content { line-height: 1.9; font-size: 1.1rem; }
+.chapter-content .chapter-image {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 16px;
+    margin: 1.5rem auto;
+    display: block;
+    box-shadow: var(--shadow);
+}
+.chapter-content h4 {
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+.chapter-content ul, .chapter-content ol { list-style-position: inside; }
+
+/* --- 9. Certificate Page Styles --- */
+.certificate-body-wrapper {
+    background-color: #e9ecef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+    font-family: 'Sarabun', sans-serif;
+}
+.certificate-page-wrapper {
+    width: 1040px;
+    height: 735px;
+    background-color: #fdfdfd;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+.certificate-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background-color: #fdfdfd;
+    background-image: repeating-linear-gradient(45deg, rgba(10, 45, 87, 0.03) 0, rgba(10, 45, 87, 0.03) 1px, transparent 1px, transparent 10px), repeating-linear-gradient(-45deg, rgba(10, 45, 87, 0.03) 0, rgba(10, 45, 87, 0.03) 1px, transparent 1px, transparent 10px);
+    border: 2px solid #b38626;
+    box-shadow: inset 0 0 0 8px #0a2d57;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 80px;
+    text-align: center;
+}
+.certificate-header, .certificate-body-content, .certificate-footer { width: 100%; }
+.cert-subtitle {
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+    color: #333333;
+    text-transform: uppercase;
+}
+.cert-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: #0a2d57;
+    margin: 0;
+}
+.cert-text {
+    font-size: 1.2rem;
+    color: #333333;
+    margin: 20px 0 0 0;
+}
+.recipient-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #b38626;
+    margin: 15px 0;
+}
+.course-name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #0a2d57;
+    margin: 10px 0 0 0;
+}
+.certificate-footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+.signature-block, .date-block {
+    width: 45%;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+.signature-name, .date-text {
+    font-size: 1rem;
+    color: #333333;
+}
+.signature-title, .date-title {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+.certificate-seal {
+    position: absolute;
+    bottom: 50px;
+    right: 80px;
+    width: 100px;
+    height: 100px;
+    background-color: #0a2d57;
+    color: #b38626;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 4px solid #b38626;
+}
+.certificate-seal i { font-size: 2.5rem; }
+.certificate-seal span {
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+.print-button {
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #0a2d57;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.print-button:hover { background-color: #082446; }
+
+/* --- 10. Role Span & Responsive --- */
+.role {
+    font-weight: 500;
+    padding: 6px 16px;
+    border-radius: 50px;
+    color: white;
+}
+.admin-role { background-color: var(--cute-mint); color: var(--text-dark); }
+.teacher-role { background-color: var(--cute-sky); color: var(--text-dark); }
+.student-role { background-color: var(--cute-peach); }
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .hero-content h1 { font-size: 2.2rem; }
+    .section-flex { flex-direction: column; }
+    .content-section { padding: 1.5rem; }
+}
